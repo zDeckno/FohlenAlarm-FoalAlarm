@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+fohlen-env/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+config.local.*
+
+# Local runner scripts & audio
+start_fohlen_gui.sh
+*.wav
+*.mp3
+
+# Model weights & local datasets/runs
+*.pt
+*.onnx
+*.engine
+*.trt
+runs/
+datasets/
+
+# Logs, databases & backups
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.old
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

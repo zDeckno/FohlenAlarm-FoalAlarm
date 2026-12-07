@@ -1,0 +1,5 @@
+ultralytics==8.4.216
+opencv-python>=4.8.0
+paho-mqtt>=2.0.0
+numpy>=1.26.0
+Pillow>=10.0.0
